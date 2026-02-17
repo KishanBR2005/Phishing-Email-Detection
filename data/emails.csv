@@ -1,0 +1,25 @@
+text,label
+"Dear Customer, we detected unusual activity on your account. Please verify your credentials at http://fake-bank.verify-login.com immediately to avoid suspension.",phishing
+"We've noticed a sign-in attempt from a new device. If this wasn't you, please click the secure link to reset your password.",phishing
+"Your invoice is attached. Please review and pay the outstanding balance to avoid late fees.",phishing
+"Action required: Confirm your payment details within 24 hours by visiting http://payments-secure.example.com.",phishing
+"Security Alert: Your mailbox quota is almost full. Verify your account to increase storage.",phishing
+"Dear user, update your payment information to continue your subscription at http://billing-update.example.com.",phishing
+"Congratulations! You've won a prize. Click http://claim-prize.example.com to claim within 48 hours.",phishing
+"We couldn't deliver your parcel. Schedule a delivery by following this link: http://fake-delivery.example.com.",phishing
+"Important: Your account will be deactivated. Confirm your login credentials here: http://account.verify.example.",phishing
+"You have a new voicemail. Listen at http://voicemail.access.example to hear your message.",phishing
+"Hi John, are you available for a quick sync tomorrow about the Q3 roadmap?",legitimate
+"Please find the attached minutes from today's meeting and the action items for the team.",legitimate
+"Reminder: Team lunch on Friday at 12pm in the main cafeteria. RSVP to HR.",legitimate
+"Your leave request has been approved. HR will update your records accordingly.",legitimate
+"Newsletter: This week we highlight the new product features and upcoming customer webinars.",legitimate
+"Your order has shipped. Tracking number: 123456789. Visit the carrier website for details.",legitimate
+"FYI — the doc you requested is in the shared folder under Projects/Alpha.",legitimate
+"Password reset request processed. If you did not request this, please contact IT support.",legitimate
+"Reminder: Company all-hands starts at 10 AM. Please join the Zoom link below.",legitimate
+"Happy Holidays from everyone at the company — enjoy the season and stay safe.",legitimate
+"Your monthly statement is ready. Log into your account dashboard to view details.",legitimate
+"We noticed multiple failed login attempts. We recommend you change your password as a precaution.",legitimate
+"Final notice: Your subscription renewal completed successfully. Thank you for staying with us.",legitimate
+"Please complete the mandatory compliance training by the end of the month.",legitimate

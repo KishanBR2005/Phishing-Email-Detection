@@ -1,0 +1,11 @@
+Subject: Urgent: Verify your account
+
+Hello,
+
+We detected suspicious activity on your account. Verify your identity immediately by following the link below to avoid suspension:
+
+http://urgent-verify.example.com
+
+Failure to act within 24 hours will result in account suspension.
+
+Security Team
